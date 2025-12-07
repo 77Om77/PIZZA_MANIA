@@ -1,0 +1,146 @@
+/* Custom Bootstrap CSS with PizzaMania color scheme */
+:root {
+  --primary-color: #a42a28;
+  --secondary-color: #6b8e23;
+  --background-color: #f5f5dc;
+  --card-bg: #ffffff;
+}
+
+/* Import Bootstrap */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+/* Custom styles to match original design */
+body {
+  background-color: var(--background-color);
+  font-family: 'Lato', sans-serif;
+  padding-top: 80px;
+}
+
+.navbar {
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.15);
+  background-color: var(--primary-color) !important;
+}
+
+.navbar-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem !important;
+}
+
+.nav-link {
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem !important;
+  border-radius: 5px;
+  margin: 0 0.25rem;
+}
+
+.nav-link:hover, .nav-link.active {
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+
+.card {
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  background: var(--card-bg);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.btn {
+  border-radius: 25px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.btn-primary:hover {
+  background-color: #802020 !important;
+  border-color: #802020 !important;
+}
+
+.btn-success {
+  background-color: var(--secondary-color) !important;
+  border-color: var(--secondary-color) !important;
+}
+
+.btn-success:hover {
+  background-color: #5a7d1e !important;
+  border-color: #5a7d1e !important;
+}
+
+.btn-outline-primary {
+  color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.btn-outline-primary:hover, 
+.btn-outline-primary.active {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+  color: white !important;
+}
+
+.hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+              url('https://images.unsplash.com/photo-1574071318508-1cdbab80d002?q=80&w=2069') center/cover;
+  color: white;
+  padding: 10rem 0;
+  margin-top: -80px;
+}
+
+.badge.bg-success {
+  background-color: var(--secondary-color) !important;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeInUp 0.6s ease both;
+}
+
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+.text-success {
+  color: var(--secondary-color) !important;
+}
+
+.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+
+.bg-success {
+  background-color: var(--secondary-color) !important;
+}
+
+.page-container {
+  min-height: 100vh;
+}
+
+.category-btn {
+  border-radius: 25px;
+  font-weight: bold;
+}
